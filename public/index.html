@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to EduFunZone</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+            color: white;
+        }
+        
+        /* Background Image */
+        .bg-image {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+        
+        /* Overlay for better text visibility */
+        .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(76, 175, 80, 0.3); /* Green tint overlay */
+            z-index: -1;
+        }
+        
+        /* Main Content Container */
+        .container {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        /* Logo and Tagline */
+        .logo {
+            font-size: 4rem;
+            font-weight: bold;
+            color: #FFD700; /* Gold color */
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+            margin-bottom: 1rem;
+            animation: bounce 2s infinite;
+        }
+        
+        .tagline {
+            font-size: 1.8rem;
+            margin-bottom: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            max-width: 800px;
+        }
+        
+        /* Main CTA Button */
+        .cta-button {
+            display: inline-block;
+            background-color: #FF5722; /* Orange */
+            color: white;
+            padding: 15px 45px;
+            font-size: 1.3rem;
+            text-decoration: none;
+            border-radius: 50px;
+            margin-bottom: 3rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+            border: 3px solid white;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+        
+        .cta-button:hover {
+            background-color: #E64A19; /* Darker orange */
+            transform: scale(1.05);
+        }
+        
+        /* Navigation Links */
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            width: 100%;
+            max-width: 800px;
+            margin-bottom: 2rem;
+        }
+        
+        .nav-item {
+            background-color: rgba(255, 255, 255, 0.85);
+            color: #2E7D32; /* Dark green */
+            padding: 12px 15px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .nav-item:hover {
+            background-color: white;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        
+        /* Footer */
+        footer {
+            position: absolute;
+            bottom: 20px;
+            width: 100%;
+            text-align: center;
+            font-size: 1rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+        
+        /* Animations */
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2.5rem;
+            }
+            
+            .tagline {
+                font-size: 1.2rem;
+                margin-bottom: 1.5rem;
+            }
+            
+            .nav-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .cta-button {
+                padding: 12px 30px;
+                font-size: 1.1rem;
+                margin-bottom: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .nav-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Elements -->
+    <img src="assets/images/kids-learning.jpg" alt="Happy children learning together" class="bg-image">
+    <div class="overlay"></div>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <h1 class="logo">EduFunZone</h1>
+        <p class="tagline">Where Learning Becomes an Adventure!</p>
+        
+        <a href="home.html" class="cta-button">Start Your Journey</a>
+        
+        <div class="nav-grid">
+            <a href="aboutus.html" class="nav-item">About Us</a>
+            <a href="learning-resources.html" class="nav-item">Learning Resources</a>
+            <a href="parental-guide.html" class="nav-item">Parental Guide</a>
+            <a href="contactus.html" class="nav-item">Contact Us</a>
+            <a href="videos.html" class="nav-item">Watch Fun Videos</a>
+            <a href="screen-time.html"class="nav-item">Screen Time</a>
+
+           
+        </div>
+        
+        <footer>
+            &copy; 2025 EduFunZone | Making Learning Fun for Kids
+        </footer>
+    </div>
+</body>
+</html>

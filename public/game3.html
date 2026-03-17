@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Match - Safety Tips</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #fafafa;
+      padding: 2rem;
+    }
+
+    h1 {
+      color: #4caf50;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      justify-content: center;
+      max-width: 400px;
+      margin: 2rem auto;
+    }
+
+    .card {
+      width: 90px;
+      height: 90px;
+      background-color: #ffeb3b;
+      border-radius: 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: #fff;
+    }
+
+    .card.flipped {
+      background-color: #8bc34a;
+    }
+
+    .card.matched {
+      background-color: #2196f3;
+      color: #fff;
+      pointer-events: none;
+    }
+
+    #feedback {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Memory Match - Safety Tips</h1>
+  <p>Match the safety images!</p>
+  
+  <div class="grid" id="grid"></div>
+  
+  <p id="feedback"></p>
+
+  <script>
+    const cardImages = [
+      { image: '🔥', name: 'Fire' },
+      { image: '🧯', name: 'Fire Extinguisher' },
+      { image: '⚠️', name: 'Warning' },
+      { image: '💧', name: 'Water' },
+      { image: '🔒', name: 'Lock' },
+      { image: '🪒', name: 'Scissors' },
+      { image: '🍏', name: 'Healthy Food' },
+      { image: '🏃‍♀️', name: 'Running' },
+    ];
+    
+    let grid = document.getElementById("grid");
+    let cards = [...cardImages, ...cardImages];
+    let flippedCards = [];
+    let matchedCards = [];
+
+    function shuffle(array) {
+      return array.sort(() => Math.random() - 0.5);
+    }
+
+    function createCard(card) {
+      const div = document.createElement("div");
+      div.classList.add("card");
+      div.dataset.name = card.name;
+      div.innerHTML = card.image;
+      div.addEventListener("click", flipCard);
+      return div;
+    }
+
+    function flipCard(event) {
+      const card = event.target;
+      if (flippedCards.length < 2 && !card.classList.contains("flipped") && !card.classList.contains("matched")) {
+        card.classList.add("flipped");
+        flippedCards.push(card);
+        
+        if (flippedCards.length === 2) {
+          checkMatch();
+        }
+      }
+    }
+
+    function checkMatch() {
+      if (flippedCards[0].dataset.name === flippedCards[1].dataset.name) {
+        flippedCards[0].classList.add("matched");
+        flippedCards[1].classList.add("matched");
+        matchedCards.push(...flippedCards);
+        flippedCards = [];
+        
+        if (matchedCards.length === cards.length) {
+          document.getElementById("feedback").textContent = "Congratulations! You've matched all safety tips!";
+          document.getElementById("feedback").style.color = "green";
+        }
+      } else {
+        setTimeout(() => {
+          flippedCards[0].classList.remove("flipped");
+          flippedCards[1].classList.remove("flipped");
+          flippedCards = [];
+        }, 1000);
+      }
+    }
+
+    function startGame() {
+      cards = shuffle(cards);
+      cards.forEach(card => {
+        const cardElement = createCard(card);
+        grid.appendChild(cardElement);
+      });
+    }
+
+    startGame();
+  </script>
+</body>
+</html>

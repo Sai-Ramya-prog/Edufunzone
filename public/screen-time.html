@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EduFunZone - Screen Time Tracker</title>
+  <style>
+    body {
+      background-color: #e6fbe6;
+      font-family: Arial;
+      padding: 30px;
+      text-align: center;
+    }
+    #timeDisplay {
+      font-size: 20px;
+      margin-top: 20px;
+      color: #2e8b57;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Welcome to EduFunZone!</h1>
+<div id="timeDisplay">Time spent: 0 minutes</div>
+
+<script>
+  let startTime = Date.now();
+
+  setInterval(() => {
+    let currentTime = Date.now();
+    let elapsedMs = currentTime - startTime;
+    let elapsedMinutes = Math.floor(elapsedMs / 60000);
+    
+    document.getElementById("timeDisplay").innerText = "Time spent: " + elapsedMinutes + " minutes";
+
+    if (elapsedMinutes >= 60) {
+      alert("You've been on EduFunZone for over an hour! Time for a little break 🌟");
+    }
+  }, 60000);
+</script>
+
+</body>
+</html>

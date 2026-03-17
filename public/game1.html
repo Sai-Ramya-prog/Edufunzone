@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animal Charades</title>
+    <style>
+        body {
+            background-color: #e6fbe6;
+            font-family: Arial;
+            text-align: center;
+            padding: 30px;
+        }
+        h1 {
+            color: #2e8b57;
+        }
+        .animal {
+            font-size: 24px;
+            color: #4CAF50;
+            margin: 20px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Animal Charades</h1>
+<div class="animal" id="animalDisplay">Click to get an animal</div>
+<button onclick="newAnimal()">New Animal</button>
+
+<script>
+    const animals = ["🐶 Dog", "🐱 Cat", "🦁 Lion", "🐵 Monkey", "🐘 Elephant", "🦒 Giraffe"];
+    function newAnimal() {
+        const random = Math.floor(Math.random() * animals.length);
+        document.getElementById("animalDisplay").textContent = animals[random];
+    }
+</script>
+
+</body>
+</html>

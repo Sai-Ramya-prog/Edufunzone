@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | EduFunZone</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Header/Navigation */
+        header {
+            background-color: #4CAF50;
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Content */
+        .main-container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* Contact Header */
+        .contact-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .contact-header h1 {
+            color: #2E7D32;
+            font-size: 2.5rem;
+        }
+
+        /* Contact Methods */
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .contact-card {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .contact-card h2 {
+            color: #4CAF50;
+            margin-top: 0;
+        }
+
+        .contact-icon {
+            font-size: 2.5rem;
+            color: #4CAF50;
+            margin-bottom: 1rem;
+        }
+
+        /* Quick Links */
+        .quick-links {
+            background-color: #E8F5E9;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 3rem;
+        }
+
+        .quick-links h2 {
+            text-align: center;
+            color: #2E7D32;
+            margin-top: 0;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            text-align: center;
+        }
+
+        .links-grid a {
+            color: #2E7D32;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .links-grid a:hover {
+            text-decoration: underline;
+        }
+
+        /* Newsletter */
+        .newsletter {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .newsletter h3 {
+            color: #2E7D32;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2E7D32;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .copyright {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <nav>
+            <a href="home.html" class="logo">EduFunZone</a>
+            <div class="nav-links">
+                <a href="aboutus.html">About Us</a>
+                <a href="learning-resources.html">Learning Resources</a>
+                <a href="parental-guide.html">Parental Guide</a>
+                <a href="contactus.html" class="active">Contact Us</a>
+                <a href="index.html" class="nav-item">Home</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Contact Header -->
+        <section class="contact-header">
+            <h1>CONNECT WITH US</h1>
+            <p>We're Here to Help! Feel free to reach out with any questions or feedback. Our team is dedicated to supporting your child's learning journey.</p>
+        </section>
+
+        <!-- Contact Methods -->
+        <section class="contact-methods">
+            <div class="contact-card">
+                <div class="contact-icon">✉️</div>
+                <h2>Email Us</h2>
+                <p>For inquiries, please contact us at:<br>
+                <strong>support@eduFunzone.com</strong></p>
+                <p>We look forward to hearing from you!</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📞</div>
+                <h2>Call Us</h2>
+                <p>You can reach us by phone at:<br>
+                <strong>+91 9952638293</strong></p>
+                <p>Our team is available to assist you during business hours.</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">🏢</div>
+                <h2>Visit Us</h2>
+                <p>Our office is located at:<br>
+                <strong>832 Learning Lane<br>
+               Hyderabad, pin 560012<br>
+                Telengana</strong></p>
+                <p>We welcome you to stop by!</p>
+            </div>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="quick-links">
+            <h2>Explore More</h2>
+            <div class="links-grid">
+                <a href="aboutus.html">About Us</a>
+                <a href="contactus.html">Contact Us</a>
+                <a href="loginform.html">Login Form</a>
+                <a href="learning-resources.html">Learning Resources</a>
+                <a href="parental-guide.html">Parental Guide</a>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <h3>Stay Updated</h3>
+            <p>Subscribe to our newsletter for the latest news and safety tips</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="#">Terms and Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        <div class="copyright">
+            Copyright © 2025 EduFunZone. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Balloon Pop</title>
+    <style>
+        body {
+            background-color: #e6fbe6;
+            font-family: Arial;
+            text-align: center;
+            padding: 30px;
+        }
+        h1 {
+            color: #2e8b57;
+        }
+        .task {
+            font-size: 50px;
+            color: #4CAF50;
+            margin: 20px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Balloon Pop Game</h1>
+<p>Click to pop a balloon and get a fun task!</p>
+<div class="task" id="taskText">🎈</div>
+<button onclick="popBalloon()">Pop Balloon</button>
+
+<script>
+    const tasks = [
+        "Jump 5 times!",
+        "Touch your toes!",
+        "Spin around twice!",
+        "Make a funny face!",
+        "Clap your hands 3 times!"
+    ];
+    function popBalloon() {
+        const random = Math.floor(Math.random() * tasks.length);
+        document.getElementById("taskText").textContent = tasks[random];
+    }
+</script>
+
+</body>
+</html>

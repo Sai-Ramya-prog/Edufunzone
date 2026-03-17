@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parental Guide | EduFunZone</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Header/Navigation */
+        header {
+            background-color: #4CAF50;
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Content */
+        .main-container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* Welcome Section */
+        .welcome-section {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background-color: #E8F5E9;
+            border-radius: 8px;
+        }
+
+        .welcome-section h1 {
+            color: #2E7D32;
+            font-size: 2.2rem;
+        }
+
+        /* Collapsible Sections */
+        .collapsible-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .section-header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 1.2rem;
+            border-radius: 8px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+
+        .section-header:hover {
+            background-color: #388E3C;
+        }
+
+        .section-header::after {
+            content: '+';
+            font-size: 1.5rem;
+        }
+
+        .section-header.active::after {
+            content: '-';
+        }
+
+        .section-content {
+            background-color: white;
+            padding: 0;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .section-content.show {
+            padding: 1.5rem;
+            max-height: 2000px;
+        }
+
+        .item-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .item-card {
+            background-color: #f5f5f5;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #4CAF50;
+        }
+
+        .item-card h3 {
+            color: #2E7D32;
+            margin-top: 0;
+        }
+
+        /* Newsletter Section */
+        .newsletter {
+            background-color: #E8F5E9;
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .newsletter h3 {
+            color: #2E7D32;
+            margin-top: 0;
+        }
+
+        .newsletter-form {
+            display: flex;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .newsletter-form input {
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px 0 0 4px;
+            width: 300px;
+            font-size: 1rem;
+        }
+
+        .newsletter-form button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 0 1.5rem;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .newsletter-form button:hover {
+            background-color: #388E3C;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2E7D32;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <nav>
+            <a href="home.html" class="logo">EduFunZone</a>
+            <div class="nav-links">
+                <a href="aboutus.html">About Us</a>
+                <a href="learning-resources.html">Learning Resources</a>
+                <a href="parental-guide.html" class="active">Parental Guide</a>
+                <a href="contactus.html">Contact Us</a>
+                <a href="index.html" class="nav-item">Home</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <h1>Welcome Parents!</h1>
+            <p>Welcome to the EduFunZone Parental Guide! This section is designed to support you in guiding your child through our interactive learning platform. Here, you'll find tips, resources, and insights to enhance their learning experience and reinforce essential safety lessons at home. Let's make learning fun and safe together!</p>
+        </section>
+
+        <!-- Resources Section -->
+        <div class="collapsible-section">
+            <div class="section-header">
+                🧾 Resources
+            </div>
+            <div class="section-content">
+                <div class="item-list">
+                    <div class="item-card">
+                        <h3>Printable Worksheets (K-5)</h3>
+                        <p>Covering math, science, and reading basics with colorful, engaging activities.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Storybook Library</h3>
+                        <p>Interactive PDFs with read-aloud features and vocabulary tips to enhance reading skills.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Educational Videos</h3>
+                        <p>Short animated clips explaining key concepts like fractions and ecosystems in child-friendly ways.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Parenting Guides</h3>
+                        <p>E-books on child development, screen time balance, and understanding different learning styles.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Flashcards Generator</h3>
+                        <p>Create custom digital or printable flashcards for revision and vocabulary building.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tips Section -->
+        <div class="collapsible-section">
+            <div class="section-header">
+                💡 Tips
+            </div>
+            <div class="section-content">
+                <div class="item-list">
+                    <div class="item-card">
+                        <h3>Set a Routine</h3>
+                        <p>Children thrive on consistency. Allocate fixed time slots for learning and breaks to create structure.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Use Real-Life Examples</h3>
+                        <p>Teach math through cooking (measuring ingredients) or shopping (counting money) to make learning practical.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Ask Open-Ended Questions</h3>
+                        <p>Promote critical thinking by encouraging "why" and "how" answers rather than just yes/no responses.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Celebrate Effort, Not Just Results</h3>
+                        <p>Praise persistence and improvement to boost confidence and develop a growth mindset.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Create a Learning Space</h3>
+                        <p>A distraction-free zone with necessary materials can help kids focus better on their activities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Activities Section -->
+        <div class="collapsible-section">
+            <div class="section-header">
+                🎨 Activities
+            </div>
+            <div class="section-content">
+                <div class="item-list">
+                    <div class="item-card">
+                        <h3>DIY Science Experiments</h3>
+                        <p>Simple experiments like making a baking soda volcano or homemade lava lamp to spark scientific curiosity.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Treasure Hunt with Clues</h3>
+                        <p>Use riddles to reinforce vocabulary or general knowledge while making learning an adventure.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Math Hopscotch</h3>
+                        <p>Create a grid with sums or times tables where children hop to the correct answer for active learning.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Story Starters</h3>
+                        <p>Give children a sentence and let them write or draw the rest of the story to boost creativity.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Recycling Craft Day</h3>
+                        <p>Make pencil holders or robots from used cartons and bottles to teach creativity and environmental awareness.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success Stories Section -->
+        <div class="collapsible-section">
+            <div class="section-header">
+                🌟 Success Stories
+            </div>
+            <div class="section-content">
+                <div class="item-list">
+                    <div class="item-card">
+                        <h3>From Screen Struggles to Reading Star</h3>
+                        <p>A mom shares how interactive stories helped her son fall in love with reading after being glued to screens.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Learning with Grandpa</h3>
+                        <p>A family started weekly learning walks with their grandparent, turning nature walks into science lessons.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Special Needs, Special Wins</h3>
+                        <p>A parent discusses how customizing flashcards and sensory activities helped their child with autism grasp basic math.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Single Dad, Double Impact</h3>
+                        <p>A working dad explains how setting a 30-minute daily "learning date" improved his daughter's school performance.</p>
+                    </div>
+                    <div class="item-card">
+                        <h3>Bonding Over Bedtime Quizzes</h3>
+                        <p>A mom created a fun bedtime quiz routine that became her child's favorite part of the day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+       
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="aboutus.html">About Us</a>
+            <a href="contactus.html">Contact Us</a>
+          
+        </div>
+        <p>&copy; 2025 EduFunZone. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Collapsible sections functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const headers = document.querySelectorAll('.section-header');
+            
+            headers.forEach(header => {
+                header.addEventListener('click', () => {
+                    header.classList.toggle('active');
+                    const content = header.nextElementSibling;
+                    
+                    if (content.classList.contains('show')) {
+                        content.classList.remove('show');
+                    } else {
+                        content.classList.add('show');
+                    }
+                });
+            });
+
+            // Open first section by default
+            if (headers.length > 0) {
+                headers[0].classList.add('active');
+                headers[0].nextElementSibling.classList.add('show');
+            }
+        });
+    </script>
+</body>
+</html>
